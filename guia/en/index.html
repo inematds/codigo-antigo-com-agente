@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Legacy Code with an AI Agent — Lock It In Before You Change It</title>
+<title>Código Antigo com Agente — Prenda Antes de Mudar</title>
 <meta name="description" content="Are you rewriting an old program? Save its current results and see which order got a different discount, shipping charge, or total in the new version.">
-<meta property="og:title" content="Legacy Code with an AI Agent — What changed in the order?">
-<meta property="og:description" content="With the Lock It In Before You Change It method, you compare two rewrites against the old program’s results. Free at inema.club.">
+<meta property="og:title" content="Código Antigo com Agente — What changed in the order?">
+<meta property="og:description" content="With the Prenda Antes de Mudar method, you compare two rewrites against the old program’s results. Free at inema.club.">
 <meta property="og:image" content="https://inematds.github.io/codigo-antigo-com-agente/guia/assets/banner-en.jpg">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/codigo-antigo-com-agente/guia/">
 <link rel="alternate" hreflang="en" href="https://inematds.github.io/codigo-antigo-com-agente/guia/en/">
@@ -303,7 +303,7 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="#top">📋 Legacy Code with an AI Agent</a>
+    <a class="logo" href="#top">📋 Código Antigo com Agente</a>
     <span class="sep" aria-hidden="true">|</span>
     <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
     <span class="sep" aria-hidden="true">-</span>
@@ -401,7 +401,7 @@
 <section id="jeitos"><div class="wrap">
 <p class="kicker">The 3 steps</p>
 <h2>Why did the order go from R$53 to R$58?</h2>
-<p class="sub">Follow the “registration” case. These amounts come from running the kit locally. Each scene shows the same purchase, from filling out the form to comparing the totals.</p>
+<p class="sub">Follow the “cadastro” (customer record) case. These amounts come from running the kit locally. Each scene shows the same purchase, from filling out the form to comparing the totals.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
 <div class="scan" data-cena="4"><div class="ctl"><span>Order form</span><button data-btn="" type="button">Pause</button></div><div class="ficha"><div data-at="1">Purchase <b>R$50.00</b></div><div data-at="2">Delivery <b>No pickup</b></div><div data-at="3">Category <b class="tipo">␣v␣</b></div><small data-at="4">␣ marks a blank space</small></div></div>
@@ -409,13 +409,13 @@
 <p class="num">Step 1</p>
 <h3>Check the input</h3>
 <p class="bom">The category code takes up three characters.</p>
-<p>On the “vip” form, the category code is an uppercase V. On the “registration” form, it’s a lowercase v with a space on each side. The purchase amount and delivery method are the same. When you test, enter each code exactly as shown.</p>
+<p>On the “vip” form, the category code is an uppercase V. On the “cadastro” form, it’s a lowercase v with a space on each side. The purchase amount and delivery method are the same. When you test, enter each code exactly as shown.</p>
 <p class="analogia">It’s like checking a copy against the original. If you fix the copy first, you erase the clue.</p>
 <ul class="chips"><li>R$50 purchase</li><li>Delivery</li><li>Category code with spaces</li></ul>
 </div>
 </article>
 <article class="jeito-l">
-<div class="scan" data-cena="4"><div class="ctl"><span>Legacy receipt</span><button data-btn="" type="button">Pause</button></div><div class="via"><b data-at="1">Registration · OK</b><div data-at="2">Purchase R$50.00<br>Discount − R$5.00</div><div data-at="3">Shipping + R$8.00</div><strong data-at="4">Total R$53.00</strong></div></div>
+<div class="scan" data-cena="4"><div class="ctl"><span>Legacy receipt</span><button data-btn="" type="button">Pause</button></div><div class="via"><b data-at="1">Cadastro · OK</b><div data-at="2">Purchase R$50.00<br>Discount − R$5.00</div><div data-at="3">Shipping + R$8.00</div><strong data-at="4">Total R$53.00</strong></div></div>
 <div class="jl-txt">
 <p class="num">Step 2</p>
 <h3>Save the output</h3>
@@ -431,13 +431,13 @@
 <p class="num">Step 3</p>
 <h3>Compare the versions</h3>
 <p class="bom">The first difference is the discount.</p>
-<p>The direct version only accepts an uppercase V with no spaces. In the “registration” case, the discount drops from R$5.00 to zero. Shipping stays the same. The characterized version recognizes the category again and matches the legacy total.</p>
+<p>The direct version only accepts an uppercase V with no spaces. In the “cadastro” case, the discount drops from R$5.00 to zero. Shipping stays the same. The characterized version recognizes the category again and matches the legacy total.</p>
 <p class="analogia">It’s like comparing two receipts line by line. When you reach the discount, you can see where the extra R$5 came from.</p>
 <ul class="chips"><li>Same shipping</li><li>Different discount</li></ul>
 </div>
 </article>
 </div>
-<p class="mut">“Registration” case · Scroll sideways if needed to see all three versions.</p>
+<p class="mut">“cadastro” case · Scroll sideways if needed to see all three versions.</p>
 <div class="tabela-wrap">
 <table class="tabela">
 <thead><tr><th></th><th>Legacy</th><th>Direct</th><th>Characterized</th></tr></thead>
@@ -502,8 +502,8 @@
 <h2>How much does it cost to repeat the comparison?</h2>
 <p class="sub">Running the kit in Python incurs no AI charges. If you ask a terminal AI tool for help, its usage is subject to your plan.</p>
 <div class="tres-c">
-<div class="bloco"><h3>🧠 AI subscription</h3><p class="mut">The AI can run the checks in the README, explain the differences in Portuguese, and guide you through the next task. This help is optional and may count toward your plan’s usage limit.</p></div>
-<div class="bloco"><h3>⚙️ Program on your computer</h3><p class="mut">Python reads the prompts, calculates the values, and compares the results using local files.</p></div>
+<div class="bloco"><h3>🧠 AI subscription</h3><p class="mut">The AI can run the checks in the README, explain the differences in English, and guide you through the next task. This help is optional and may count toward your plan’s usage limit.</p></div>
+<div class="bloco"><h3>⚙️ Program on your computer</h3><p class="mut">Python reads the orders, calculates the values, and compares the results using local files.</p></div>
 <div class="bloco"><h3>🔌 External services</h3><p class="mut">The kit doesn't use external services. Once you've downloaded the files and installed Python, you can repeat the comparison offline.</p></div>
 </div>
 <table class="tabela">
@@ -519,22 +519,22 @@
 <section id="precisa"><div class="wrap">
 <p class="kicker">Using the kit on your computer</p>
 <h2>What to have ready before you start</h2>
-<p class="sub"><strong>Just want to follow the math?</strong> <a href="#jeitos">See the prompt in all three scenes</a>, even on your phone.</p>
+<p class="sub"><strong>Just want to follow the math?</strong> <a href="#jeitos">See the order in all three scenes</a>, even on your phone.</p>
 <div class="duas">
 <div class="bloco">
 <h3>What you need</h3>
 <ul class="lista sim">
 <li><div><strong>A computer with <a href="https://www.python.org/downloads/">Python</a> 3.8 or later</strong><span>Python runs the programs in the kit. The measurements used version 3.12.3.</span></div></li>
-<li><div><strong>A copy of the repository</strong><span>Download the whole folder to keep the programs, prompts, and saved responses together.</span></div></li>
+<li><div><strong>A copy of the repository</strong><span>Download the whole folder to keep the programs, orders, and saved responses together.</span></div></li>
 <li><div><strong>A way to run the example</strong><span>Follow the README on your own or ask an AI tool that works in your terminal. It can read the folder and run programs on your computer.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
 <h3>What the kit doesn't promise</h3>
 <ul class="lista">
-<li><div><strong>Read your spreadsheet automatically</strong><span>The example uses made-up prompts in its own format.</span></div></li>
+<li><div><strong>Read your spreadsheet automatically</strong><span>The example uses sample orders in its own format.</span></div></li>
 <li><div><strong>Choose the right rule</strong><span>The team decides whether to keep or change the behavior it sees.</span></div></li>
-<li><div><strong>Evaluate the entire system</strong><span>The comparison covers the four fields in the prompts used for this run.</span></div></li>
+<li><div><strong>Evaluate the entire system</strong><span>The comparison covers the four fields in the orders used for this run.</span></div></li>
 </ul>
 </div>
 </div>
@@ -602,7 +602,7 @@
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
-<h2>Which prompt would you check first if the monthly total changed?</h2>
+<h2>Which order would you check first if the monthly total changed?</h2>
 <p>Código Antigo com Agente is free to use online at inema.club.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
 <p class="tresv"><a href="#passos">Step-by-step roadmap</a><a href="https://github.com/inematds/codigo-antigo-com-agente/blob/main/PLAYBOOK.en.md">Build from scratch (Playbook)</a><a href="https://github.com/inematds/codigo-antigo-com-agente">The kit on GitHub</a></p>
@@ -612,7 +612,7 @@
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Legacy Code with an AI Agent · an INEMA kit</span>
+    <span>Código Antigo com Agente · an INEMA kit</span>
     <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
     <a href="https://github.com/inematds/codigo-antigo-com-agente" target="_blank" rel="noopener">GitHub</a>
   </nav>

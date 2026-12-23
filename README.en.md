@@ -1,4 +1,4 @@
-# Código Antigo com Agente / Lock In Behavior Before You Change It
+# Código Antigo com Agente / Prenda Antes de Mudar
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -18,7 +18,7 @@ To follow along without installing anything, read the guide. To run the comparis
 
 ---
 
-[Build from scratch](PLAYBOOK.en.md) · [Prompts for Claude Code and Codex](PROMPTS.md) · [Recorded run](medicao.txt)
+[Build from scratch](PLAYBOOK.en.md) · [Prompts for Claude Code and Codex](PROMPTS.md) (in Portuguese) · [Recorded run](medicao.txt)
 
 The `base` order is worth R$ 100. With the discount, it drops to R$ 90. Would you charge for shipping? The direct rewrite charges R$ 8. The old program uses the gross amount and waives the shipping fee. The characterization test captures that decision before any changes.
 

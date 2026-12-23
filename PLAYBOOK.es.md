@@ -1,22 +1,22 @@
-# Fija el comportamiento antes de cambiarlo · laboratorio de pedidos
+# Código Antigo com Agente · Prenda Antes de Mudar
 
 Vas a construir un verificador que muestra qué campos cambiaron en cada pedido. Se ejecuta bajo demanda en la terminal.
 
     casos.jsonl → legado.py → congelado.json
-    mesmos casos → rotina escolhida → lote.py compara com o congelado → 0, 1 ou 2
+    mismos pedidos → rutina elegida → lote.py compara con la base → 0, 1 o 2
 
-Usa Bash y Python 3.8+. Probado en Linux con Python 3.12.3 el 23/12/2026. El coste local de los servicios es de R$ 0. Los [prompts opcionales](PROMPTS.md) te permiten pedirle al agente que construya el laboratorio por etapas. Para reproducir la experiencia con exactitud, ejecuta los bloques siguientes en la misma sesión.
+Usa Bash y Python 3.8+. Probado en Linux con Python 3.12.3 el 23/12/2026. El coste local de los servicios es de R$ 0. Los [prompts opcionales](PROMPTS.md) (en portugués) te permiten pedirle al agente que construya el laboratorio por etapas. Para reproducir la experiencia con exactitud, ejecuta los bloques siguientes en la misma sesión.
 
 ## Árbol final del laboratorio
 
     pedidos/
-      legado.py                rotina antiga simulada
-      casos.jsonl              um pedido sintético por linha
-      lote.py                  leitura, congelamento e comparação
-      congelado.json           entradas e saídas gravadas pelo legado
-      test_caracterizacao.py   proteção inicial do comportamento
-      direta.py                controle com simplificações
-      caracterizada.py         reescrita que preserva as decisões
+      legado.py                rutina antigua simulada
+      casos.jsonl              un pedido ficticio por línea
+      lote.py                  lectura, registro y comparación
+      congelado.json           entradas y salidas grabadas por el programa anterior
+      test_caracterizacao.py   prueba inicial del comportamiento
+      direta.py                control simplificado a propósito
+      caracterizada.py         reescritura que conserva las decisiones
       test_kit.py              pruebas de comportamiento y terminal
       medicao-local.txt              registro de tu ejecución
 
@@ -382,7 +382,7 @@ Deberías ver 9 pruebas y el resultado `OK`. Las pruebas crean archivos temporal
 grep '^saida=' medicao-local.txt
 ```
 
-Los códigos esperados son 0, 1 y 0, en ese orden. Compara las líneas con la [medición del kit](medicao.txt). La fecha será la de tu equipo. Cuenta los IDs únicos y usa la tabla del [README](README.md) para relacionar cada decisión con el pedido que la aísla.
+Los códigos esperados son 0, 1 y 0, en ese orden. Compara las líneas con la [medición del kit](medicao.txt). La fecha será la de tu equipo. Cuenta los IDs únicos y usa la tabla del [README](README.es.md) para relacionar cada decisión con el pedido que la aísla.
 
 ## Ejecución y resolución de problemas
 

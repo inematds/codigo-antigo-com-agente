@@ -1,4 +1,4 @@
-# Código Antigo com Agente / Fija el comportamiento antes de cambiarlo
+# Código Antigo com Agente / Prenda Antes de Mudar
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -18,7 +18,7 @@ Para seguir el ejemplo sin instalar nada, lee la guía. Para ejecutarlo localmen
 
 ---
 
-[Construir desde cero](PLAYBOOK.es.md) · [Instrucciones para Claude Code y Codex](PROMPTS.md) · [Registro de ejecución](medicao.txt)
+[Construir desde cero](PLAYBOOK.es.md) · [Instrucciones para Claude Code y Codex](PROMPTS.md) (en portugués) · [Registro de ejecución](medicao.txt)
 
 El pedido `base` vale R$ 100. Con el descuento, baja a R$ 90. ¿Cobrarías el envío? La reescritura directa cobra R$ 8. El programa antiguo usa el importe bruto y no cobra el envío. La prueba de caracterización registra esa decisión antes de hacer cambios.
 

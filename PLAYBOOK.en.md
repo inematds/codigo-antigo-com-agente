@@ -1,22 +1,22 @@
-# Lock It Down Before You Change It · Order Lab
+# Código Antigo com Agente · Prenda Antes de Mudar
 
 You’ll build a checker that shows which fields changed in each order. It runs on demand in the terminal.
 
     casos.jsonl → legado.py → congelado.json
-    mesmos casos → rotina escolhida → lote.py compara com o congelado → 0, 1 ou 2
+    same orders → chosen routine → lote.py compares with the baseline → 0, 1, or 2
 
-Use Bash and Python 3.8+. Tested on Linux with Python 3.12.3 on 23/12/2026. Local service costs are R$ 0. The [optional prompts](PROMPTS.md) let you ask the agent to build the checker one step at a time. To reproduce the experience exactly, run all the blocks below in the same terminal session.
+Use Bash and Python 3.8+. Tested on Linux with Python 3.12.3 on 23/12/2026. Local service costs are R$ 0. The [optional prompts](PROMPTS.md) (in Portuguese) let you ask the agent to build the checker one step at a time. To reproduce the experience exactly, run all the blocks below in the same terminal session.
 
 ## Final Lab Directory Tree
 
     pedidos/
-      legado.py                rotina antiga simulada
-      casos.jsonl              um pedido sintético por linha
-      lote.py                  leitura, congelamento e comparação
-      congelado.json           entradas e saídas gravadas pelo legado
-      test_caracterizacao.py   proteção inicial do comportamento
-      direta.py                controle com simplificações
-      caracterizada.py         reescrita que preserva as decisões
+      legado.py                simulated legacy routine
+      casos.jsonl              one sample order per line
+      lote.py                  read, freeze, and compare
+      congelado.json           input and output recorded from the legacy code
+      test_caracterizacao.py   initial behavior test
+      direta.py                deliberately simplified control
+      caracterizada.py         rewrite that preserves the decisions
       test_kit.py              behavior and terminal tests
       medicao-local.txt              record of your run
 
@@ -382,7 +382,7 @@ Expect 9 tests and `OK`. The tests use temporary files to check error handling w
 grep '^saida=' medicao-local.txt
 ```
 
-Expect `0`, `1`, and `0` in that order. Compare the lines with the [kit’s recorded results](medicao.txt). The date comes from your machine. Count the unique IDs and use the table in the [README](README.md) to match each decision to the order that isolates it.
+Expect `0`, `1`, and `0` in that order. Compare the lines with the [kit’s recorded results](medicao.txt). The date comes from your machine. Count the unique IDs and use the table in the [README](README.en.md) to match each decision to the order that isolates it.
 
 ## Running the Lab and Troubleshooting
 
