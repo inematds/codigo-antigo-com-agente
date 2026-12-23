@@ -1,0 +1,4 @@
+__pycache__/
+*.codex.log
+guia/assets/.perfil*
+guia/assets/hero.png

@@ -1,0 +1,13 @@
+{"id":"comum","bruto":5000,"tipo":"N","retirada":false}
+{"id":"vip","bruto":5000,"tipo":"V","retirada":false}
+{"id":"cadastro","bruto":5000,"tipo":" v ","retirada":false}
+{"id":"fracao","bruto":5009,"tipo":"V","retirada":false}
+{"id":"abaixo","bruto":9999,"tipo":"N","retirada":false}
+{"id":"limite","bruto":10000,"tipo":"N","retirada":false}
+{"id":"base","bruto":10000,"tipo":"V","retirada":false}
+{"id":"teto","bruto":15000,"tipo":"V","retirada":false}
+{"id":"excesso","bruto":15010,"tipo":"V","retirada":false}
+{"id":"balcao","bruto":5000,"tipo":"N","retirada":true}
+{"id":"zero","bruto":0,"tipo":"N","retirada":false}
+{"id":"minimo","bruto":1,"tipo":"N","retirada":false}
+{"id":"combinado","bruto":10009,"tipo":" v ","retirada":true}

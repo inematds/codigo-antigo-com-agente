@@ -1,0 +1,22 @@
+2026-12-23T14:08:56-03:00
+Python 3.12.3
+c6cbb6bddd08196ac645697cd14700fe62dcc83f71e1eab0336941f1b33da12d  congelado.json
+legado casos=13 divergentes=0 campos=0
+saida=0
+caso=cadastro campo=desconto esperado=500 obtido=0
+caso=cadastro campo=total esperado=5300 obtido=5800
+caso=fracao campo=desconto esperado=500 obtido=501
+caso=fracao campo=total esperado=5309 obtido=5308
+caso=base campo=frete esperado=0 obtido=800
+caso=base campo=total esperado=9000 obtido=9800
+caso=excesso campo=desconto esperado=1500 obtido=1501
+caso=excesso campo=total esperado=13510 obtido=13509
+caso=zero campo=status esperado='RECUSADO' obtido='OK'
+caso=zero campo=frete esperado=0 obtido=800
+caso=zero campo=total esperado=0 obtido=800
+caso=combinado campo=desconto esperado=1000 obtido=0
+caso=combinado campo=total esperado=9009 obtido=10009
+direta casos=13 divergentes=6 campos=13
+saida=1
+caracterizada casos=13 divergentes=0 campos=0
+saida=0

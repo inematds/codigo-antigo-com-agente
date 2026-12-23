@@ -1,0 +1,162 @@
+{
+  "pedidos": {
+    "comum": {
+      "id": "comum",
+      "bruto": 5000,
+      "tipo": "N",
+      "retirada": false
+    },
+    "vip": {
+      "id": "vip",
+      "bruto": 5000,
+      "tipo": "V",
+      "retirada": false
+    },
+    "cadastro": {
+      "id": "cadastro",
+      "bruto": 5000,
+      "tipo": " v ",
+      "retirada": false
+    },
+    "fracao": {
+      "id": "fracao",
+      "bruto": 5009,
+      "tipo": "V",
+      "retirada": false
+    },
+    "abaixo": {
+      "id": "abaixo",
+      "bruto": 9999,
+      "tipo": "N",
+      "retirada": false
+    },
+    "limite": {
+      "id": "limite",
+      "bruto": 10000,
+      "tipo": "N",
+      "retirada": false
+    },
+    "base": {
+      "id": "base",
+      "bruto": 10000,
+      "tipo": "V",
+      "retirada": false
+    },
+    "teto": {
+      "id": "teto",
+      "bruto": 15000,
+      "tipo": "V",
+      "retirada": false
+    },
+    "excesso": {
+      "id": "excesso",
+      "bruto": 15010,
+      "tipo": "V",
+      "retirada": false
+    },
+    "balcao": {
+      "id": "balcao",
+      "bruto": 5000,
+      "tipo": "N",
+      "retirada": true
+    },
+    "zero": {
+      "id": "zero",
+      "bruto": 0,
+      "tipo": "N",
+      "retirada": false
+    },
+    "minimo": {
+      "id": "minimo",
+      "bruto": 1,
+      "tipo": "N",
+      "retirada": false
+    },
+    "combinado": {
+      "id": "combinado",
+      "bruto": 10009,
+      "tipo": " v ",
+      "retirada": true
+    }
+  },
+  "resultados": {
+    "comum": {
+      "status": "OK",
+      "desconto": 0,
+      "frete": 800,
+      "total": 5800
+    },
+    "vip": {
+      "status": "OK",
+      "desconto": 500,
+      "frete": 800,
+      "total": 5300
+    },
+    "cadastro": {
+      "status": "OK",
+      "desconto": 500,
+      "frete": 800,
+      "total": 5300
+    },
+    "fracao": {
+      "status": "OK",
+      "desconto": 500,
+      "frete": 800,
+      "total": 5309
+    },
+    "abaixo": {
+      "status": "OK",
+      "desconto": 0,
+      "frete": 800,
+      "total": 10799
+    },
+    "limite": {
+      "status": "OK",
+      "desconto": 0,
+      "frete": 0,
+      "total": 10000
+    },
+    "base": {
+      "status": "OK",
+      "desconto": 1000,
+      "frete": 0,
+      "total": 9000
+    },
+    "teto": {
+      "status": "OK",
+      "desconto": 1500,
+      "frete": 0,
+      "total": 13500
+    },
+    "excesso": {
+      "status": "OK",
+      "desconto": 1500,
+      "frete": 0,
+      "total": 13510
+    },
+    "balcao": {
+      "status": "OK",
+      "desconto": 0,
+      "frete": 0,
+      "total": 5000
+    },
+    "zero": {
+      "status": "RECUSADO",
+      "desconto": 0,
+      "frete": 0,
+      "total": 0
+    },
+    "minimo": {
+      "status": "OK",
+      "desconto": 0,
+      "frete": 800,
+      "total": 801
+    },
+    "combinado": {
+      "status": "OK",
+      "desconto": 1000,
+      "frete": 0,
+      "total": 9009
+    }
+  }
+}
