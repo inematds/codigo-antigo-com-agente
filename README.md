@@ -28,6 +28,13 @@ Um teste de caracterização registra uma resposta observada para poder conferi-
 
 Leia a rotina em [legado.py](legado.py), siga um pedido em [casos.jsonl](casos.jsonl) e procure o mesmo ID em [congelado.json](congelado.json). Compare [direta.py](direta.py) e [caracterizada.py](caracterizada.py) só depois de entender o que o lote mede. O legado é uma simulação em Python com variáveis de trabalho e decisões em sequência. Não requer GnuCOBOL. Use Python 3.8 ou superior, só com a biblioteca padrão.
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e comparar os pedidos no seu computador com Python não custa nada. Só há gasto se você pedir ajuda a uma IA de terminal: ela usa o limite do seu plano. O kit não chama nenhum serviço pago.
+
+- **🧠 IA:** É opcional. Com os prompts do kit, a IA de terminal lê as regras, reescreve o programa e explica as diferenças. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O Python guarda as respostas do programa antigo, compara as reescritas e roda os testes. Tudo no seu computador, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para você treinar, com pedidos fictícios, como guardar as respostas de um programa antigo e achar o que mudou depois da reescrita. Para isso, você recebe:

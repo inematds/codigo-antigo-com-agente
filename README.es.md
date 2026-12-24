@@ -28,6 +28,13 @@ Una prueba de caracterización registra una respuesta observada para comprobarla
 
 Lee la rutina en [legado.py](legado.py), sigue un pedido en [casos.jsonl](casos.jsonl) y busca el mismo ID en [congelado.json](congelado.json). Compara [direta.py](direta.py) y [caracterizada.py](caracterizada.py) una vez que entiendas qué mide el lote. El programa antiguo es una simulación en Python con variables de trabajo y decisiones en secuencia. No requiere GnuCOBOL. Usa Python 3.8 o superior con la biblioteca estándar.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y comparar los pedidos en tu computadora con Python no cuesta nada. Solo hay gasto si le pides ayuda a una IA de terminal: usa el límite de tu plan. El kit no llama a ningún servicio de pago.
+
+- **🧠 IA:** Es opcional. Con los prompts del kit, la IA de terminal lee las reglas, reescribe el programa y explica las diferencias. Eso gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Python guarda las respuestas del programa antiguo, compara las versiones reescritas y ejecuta las pruebas. Todo en tu computadora, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a practicar, con pedidos ficticios, cómo guardar las respuestas de un programa antiguo y detectar qué cambió después de la reescritura. Para eso, recibes lo siguiente:

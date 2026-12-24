@@ -28,6 +28,13 @@ A characterization test records an observed response so you can check it later. 
 
 Read the routine in [legado.py](legado.py), follow an order in [casos.jsonl](casos.jsonl), and look up the same ID in [congelado.json](congelado.json). Compare [direta.py](direta.py) and [caracterizada.py](caracterizada.py) once you understand what the batch measures. The legacy program is a Python simulation with working variables and decisions made in sequence. It does not require GnuCOBOL. Use Python 3.8 or later with just the standard library.
 
+## How much it costs
+
+The guide and the kit are free, and comparing the orders on your computer with Python costs nothing. You only spend anything if you ask a terminal AI tool for help: it uses your plan's usage limit. The kit doesn't call any paid service.
+
+- **🧠 AI:** It's optional. With the kit's prompts, the terminal AI tool reads the rules, rewrites the program, and explains the differences. This uses your plan's usage limit.
+- **⚙️ Software, no AI:** Python saves the old program's responses, compares the rewritten versions, and runs the tests. Everything happens on your computer, with no AI usage.
+
 ## What’s in the kit
 
 This kit helps you practice saving the legacy program’s responses and finding what changed after a rewrite, using sample orders. Here’s what you get:
