@@ -28,6 +28,27 @@ Una prueba de caracterización registra una respuesta observada para comprobarla
 
 Lee la rutina en [legado.py](legado.py), sigue un pedido en [casos.jsonl](casos.jsonl) y busca el mismo ID en [congelado.json](congelado.json). Compara [direta.py](direta.py) y [caracterizada.py](caracterizada.py) una vez que entiendas qué mide el lote. El programa antiguo es una simulación en Python con variables de trabajo y decisiones en secuencia. No requiere GnuCOBOL. Usa Python 3.8 o superior con la biblioteca estándar.
 
+## Qué incluye el kit
+
+Este kit te ayuda a practicar, con pedidos ficticios, cómo guardar las respuestas de un programa antiguo y detectar qué cambió después de la reescritura. Para eso, recibes lo siguiente:
+
+**Los componentes principales**
+
+- **[Programa que compara las respuestas](lote.py)**: registra las respuestas del programa antiguo y muestra, pedido por pedido, qué campos cambiaron en la nueva versión.
+- **[Programa antiguo de ejemplo](legado.py)**: calcula el descuento, el costo de envío y el total de un pedido al simular en Python una rutina antigua de facturación.
+- **[Conjunto de 13 pedidos ficticios](casos.jsonl)**: reúne pedidos típicos y casos poco comunes, como una compra de importe cero, una fracción de centavo y la recogida en el mostrador.
+- **[Salida congelada](congelado.json)**: guarda cada pedido junto con la respuesta del programa antiguo para usarla como referencia en la comparación.
+- **[Reescritura directa](direta.py)**: simplifica las reglas a propósito y cambia la respuesta de 6 de los 13 pedidos para que puedas ver las diferencias.
+- **[Reescritura caracterizada](caracterizada.py)**: organiza las decisiones en partes fáciles de leer y reproduce las respuestas del programa antiguo en los 13 pedidos del conjunto.
+
+**Qué más incluye el kit**
+
+- **[Cuatro prompts para tu IA (en portugués)](PROMPTS.md)**: guía a la IA de la terminal en cuatro etapas para identificar las reglas, registrar las respuestas, reescribir el programa y verificar el resultado.
+- **[Guía para construir el ejemplo desde cero](PLAYBOOK.es.md)**: te enseña a montar el ejemplo a partir de una carpeta vacía e incluye el código, los comandos y el resultado esperado.
+- **[Prueba del programa antiguo](test_caracterizacao.py)**: verifica que el programa antiguo siga dando las mismas respuestas que se guardaron en la salida congelada.
+- **[Pruebas del kit](test_kit.py)**: verifica las reglas de la reescritura, la comparación y los mensajes de error que aparecen cuando el archivo de entrada no es válido.
+- **[Registro de resultados](medicao.txt)**: muestra el resultado de una ejecución real con las tres versiones para que puedas compararlo con el que obtengas en tu computadora.
+
 ## El proceso de principio a fin
 
 Usa un terminal de Linux. En Windows, puedes usar WSL con Python o seguir el ejemplo en la guía.

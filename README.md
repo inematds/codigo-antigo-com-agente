@@ -28,6 +28,27 @@ Um teste de caracterização registra uma resposta observada para poder conferi-
 
 Leia a rotina em [legado.py](legado.py), siga um pedido em [casos.jsonl](casos.jsonl) e procure o mesmo ID em [congelado.json](congelado.json). Compare [direta.py](direta.py) e [caracterizada.py](caracterizada.py) só depois de entender o que o lote mede. O legado é uma simulação em Python com variáveis de trabalho e decisões em sequência. Não requer GnuCOBOL. Use Python 3.8 ou superior, só com a biblioteca padrão.
 
+## O que vem no kit
+
+Este kit serve para você treinar, com pedidos fictícios, como guardar as respostas de um programa antigo e achar o que mudou depois da reescrita. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Programa que compara as respostas](lote.py)**: grava as respostas do programa antigo e mostra, pedido por pedido, cada campo que mudou na nova versão.
+- **[Programa antigo de exemplo](legado.py)**: calcula desconto, frete e total de um pedido, imitando em Python uma rotina antiga de faturamento.
+- **[Lote de 13 pedidos fictícios](casos.jsonl)**: reúne pedidos comuns e casos de limite, como valor zero, fração de centavo e retirada no balcão.
+- **[Respostas congeladas](congelado.json)**: guarda cada pedido junto com a resposta do programa antigo, para servir de base na comparação.
+- **[Reescrita direta](direta.py)**: simplifica as regras de propósito e muda a resposta de 6 dos 13 pedidos, para você ver as diferenças.
+- **[Reescrita que preserva as regras](caracterizada.py)**: separa as decisões em partes fáceis de ler e repete as respostas antigas nos 13 pedidos do lote.
+
+**O que vem junto**
+
+- **[Quatro prompts para a sua IA](PROMPTS.md)**: orienta a IA de terminal em quatro etapas: mapear, registrar as respostas, reescrever e conferir.
+- **[Playbook para construir do zero](PLAYBOOK.md)**: ensina a montar o exemplo desde a pasta vazia, com o código, os comandos e o resultado esperado.
+- **[Teste do programa antigo](test_caracterizacao.py)**: confere se o programa antigo ainda dá as mesmas respostas que foram congeladas.
+- **[Testes do kit](test_kit.py)**: confere as regras da reescrita, a comparação e os avisos de erro quando o arquivo de entrada é inválido.
+- **[Registro da medição](medicao.txt)**: mostra o resultado de uma rodada real com as três versões, para você comparar com a sua.
+
 ## O processo, do início ao fim
 
 Use um terminal Linux. No Windows, você pode usar o WSL com Python ou acompanhar o exemplo no guia.

@@ -28,6 +28,27 @@ A characterization test records an observed response so you can check it later. 
 
 Read the routine in [legado.py](legado.py), follow an order in [casos.jsonl](casos.jsonl), and look up the same ID in [congelado.json](congelado.json). Compare [direta.py](direta.py) and [caracterizada.py](caracterizada.py) once you understand what the batch measures. The legacy program is a Python simulation with working variables and decisions made in sequence. It does not require GnuCOBOL. Use Python 3.8 or later with just the standard library.
 
+## What’s in the kit
+
+This kit helps you practice saving the legacy program’s responses and finding what changed after a rewrite, using sample orders. Here’s what you get:
+
+**Main components**
+
+- **[Program that compares each response](lote.py)**: saves the legacy program’s responses and shows which fields changed in the new version for each order.
+- **[Sample legacy program](legado.py)**: calculates an order’s discount, shipping cost, and total by simulating a legacy billing routine in Python.
+- **[Batch of 13 sample orders](casos.jsonl)**: includes typical orders and edge cases, such as a zero purchase amount, a fraction of a cent, and pickup at the counter.
+- **[Frozen output](congelado.json)**: keeps each order alongside the legacy program’s response so you can use it as the baseline for comparison.
+- **[Direct rewrite](direta.py)**: simplifies the rules on purpose and changes the responses for 6 of the 13 orders so you can see the differences.
+- **[Characterized rewrite](caracterizada.py)**: breaks the decision logic into easy-to-read parts and matches the legacy program’s responses for all 13 orders.
+
+**What else is included**
+
+- **[Four prompts for your AI (in Portuguese)](PROMPTS.md)**: guides the AI in your terminal through four steps to map the rules, save the responses, rewrite the program, and check the results.
+- **[Playbook for building from scratch](PLAYBOOK.en.md)**: walks you through building the example from an empty folder, with the code, commands, and expected results.
+- **[Legacy program test](test_caracterizacao.py)**: checks that the legacy program still produces the same responses as the frozen output.
+- **[Kit tests](test_kit.py)**: check the rewrite’s rules, the comparison, and the error messages for invalid input files.
+- **[Sample run results](medicao.txt)**: shows the results from an actual run of all three versions so you can compare them with your own.
+
 ## The process from start to finish
 
 Use a Linux terminal. On Windows, you can use WSL with Python or follow the example in the guide.
